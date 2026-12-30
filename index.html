@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flashcard Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Flashcard Generator</h1>
+
+    <div id="input-form">
+        <h3>Enter up to 8 Words and Definitions</h3>
+        <form id="flashcard-form">
+            <div class="input-group">
+                <label for="word1">Word 1:</label>
+                <input type="text" id="word1" name="word1">
+                <label for="definition1">Definition 1:</label>
+                <input type="text" id="definition1" name="definition1">
+            </div>
+            <div class="input-group">
+                <label for="word2">Word 2:</label>
+                <input type="text" id="word2" name="word2">
+                <label for="definition2">Definition 2:</label>
+                <input type="text" id="definition2" name="definition2">
+            </div>
+            <div class="input-group">
+                <label for="word3">Word 3:</label>
+                <input type="text" id="word3" name="word3">
+                <label for="definition3">Definition 3:</label>
+                <input type="text" id="definition3" name="definition3">
+            </div>
+            <div class="input-group">
+                <label for="word4">Word 4:</label>
+                <input type="text" id="word4" name="word4">
+                <label for="definition4">Definition 4:</label>
+                <input type="text" id="definition4" name="definition4">
+            </div>
+            <div class="input-group">
+                <label for="word5">Word 5:</label>
+                <input type="text" id="word5" name="word5">
+                <label for="definition5">Definition 5:</label>
+                <input type="text" id="definition5" name="definition5">
+            </div>
+            <div class="input-group">
+                <label for="word6">Word 6:</label>
+                <input type="text" id="word6" name="word6">
+                <label for="definition6">Definition 6:</label>
+                <input type="text" id="definition6" name="definition6">
+            </div>
+            <div class="input-group">
+                <label for="word7">Word 7:</label>
+                <input type="text" id="word7" name="word7">
+                <label for="definition7">Definition 7:</label>
+                <input type="text" id="definition7" name="definition7">
+            </div>
+            <div class="input-group">
+                <label for="word8">Word 8:</label>
+                <input type="text" id="word8" name="word8">
+                <label for="definition8">Definition 8:</label>
+                <input type="text" id="definition8" name="definition8">
+            </div>
+            <button type="button" id="generate-pdf">Generate PDF</button>
+        </form>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
